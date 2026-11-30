@@ -1660,23 +1660,6 @@ files = [
 langchain-core = ">=1.2.31,<2.0.0"
 
 [[package]]
-name = "langchainhub"
-version = "0.1.21"
-description = "The LangChain Hub API client"
-optional = false
-python-versions = "<4.0,>=3.8.1"
-groups = ["dev"]
-files = [
-    {file = "langchainhub-0.1.21-py3-none-any.whl", hash = "sha256:1cc002dc31e0d132a776afd044361e2b698743df5202618cf2bad399246b895f"},
-    {file = "langchainhub-0.1.21.tar.gz", hash = "sha256:723383b3964a47dbaea6ad5d0ef728accefbc9d2c07480e800bdec43510a8c10"},
-]
-
-[package.dependencies]
-packaging = ">=23.2,<25"
-requests = ">=2,<3"
-types-requests = ">=2.31.0.2,<3.0.0.0"
-
-[[package]]
 name = "langgraph"
 version = "1.2.6"
 description = "Building stateful, multi-actor applications with LLMs"
@@ -1787,7 +1770,7 @@ vcr = ["vcrpy (>=7.0.0)"]
 
 [[package]]
 name = "llmstudio"
-version = "1.1.1a2"
+version = "1.1.1a3"
 description = "Prompt Perfection at Your Fingertips"
 optional = false
 python-versions = ">=3.10,<3.15"
@@ -1798,7 +1781,6 @@ develop = true
 [package.dependencies]
 langchain = "^1.2.8"
 langchain-experimental = "^0"
-langchainhub = "^0"
 llmstudio-core = "^1.0.0"
 pydantic = "^2.5"
 python-dotenv = ">=0.4.0,<2.0.0"
@@ -1813,7 +1795,7 @@ url = "libs/llmstudio"
 
 [[package]]
 name = "llmstudio-core"
-version = "1.1.5a4"
+version = "1.1.5a5"
 description = "LLMStudio core capabilities for routing llm calls for any vendor. No proxy server required. For that use llmstudio[proxy]"
 optional = false
 python-versions = ">=3.10,<3.15"
@@ -1868,9 +1850,10 @@ develop = true
 
 [package.dependencies]
 alembic = "^1.15.2"
-fastapi = "^0.128"
+fastapi = ">=0.128,<0.137"
 google-cloud-bigquery-storage = "^2.27.0"
 pydantic = "^2.5"
+python-dotenv = "^1.0"
 requests = "^2.31"
 sqlalchemy = "^2"
 sqlalchemy-bigquery = "^1.17.0"
@@ -3590,21 +3573,6 @@ discord = ["envwrap", "requests"]
 notebook = ["ipywidgets (>=6)"]
 slack = ["envwrap", "slack-sdk"]
 telegram = ["envwrap", "requests"]
-
-[[package]]
-name = "types-requests"
-version = "2.33.0.20260518"
-description = "Typing stubs for requests"
-optional = false
-python-versions = ">=3.10"
-groups = ["dev"]
-files = [
-    {file = "types_requests-2.33.0.20260518-py3-none-any.whl", hash = "sha256:626d697d1adaaff76e2044dc8c5c051d8f21abc157bdfe204a75558076fe0bf0"},
-    {file = "types_requests-2.33.0.20260518.tar.gz", hash = "sha256:df7bd3bfe0ca8402dfb841e7d9be714bb5578203283d66d7dc4ef69343449a5e"},
-]
-
-[package.dependencies]
-urllib3 = ">=2"
 
 [[package]]
 name = "typing-extensions"
